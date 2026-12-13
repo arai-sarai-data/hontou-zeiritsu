@@ -1,0 +1,45 @@
+{
+ "repo": "arai-sarai-data/hontou-zeiritsu",
+ "title": "大企業の本当の税率",
+ "title_en": "What Big Companies Really Pay in Tax",
+ "short": "大企業の本当の税率",
+ "short_en": "What Big Companies Really Pay in Tax",
+ "tagline": "法人税の法定実効税率は約30％。有価証券報告書の数字で、利益に対して実際にいくら法人税等を払っているかを会社ごとに並べました。",
+ "tagline_en": "Japan's statutory corporate tax rate is about 30%. From annual securities reports, we compare what each listed company actually books as current tax against its pre-tax profit.",
+ "color": "#2b8a3e",
+ "hashtags": [
+  "法人税",
+  "実効税率",
+  "有価証券報告書"
+ ],
+ "langs": [
+  "ja",
+  "en",
+  "zh",
+  "ko",
+  "es"
+ ],
+ "search": {
+  "placeholder": "会社名・業種で検索",
+  "placeholder_en": "Search"
+ },
+ "about": {
+  "what": "EDINET（金融庁）に提出された有価証券報告書のXBRLデータから、連結の税引前当期純利益と、法人税・住民税及び事業税（当期分）を取り出して割合を計算します。",
+  "method": "負担率（当期）＝法人税、住民税及び事業税 ÷ 税引前当期純利益（連結。IFRSは当期税金費用 ÷ 税引前利益）。税引前利益が100億円以上の会社が対象。",
+  "notes": [
+   "税率が低い理由には、過去の赤字の繰越控除、研究開発税制、海外子会社の利益（現地で課税）、受取配当の非課税などがあり、違法な節税を意味しません。",
+   "法人税等には海外の税金を含むことがあります。",
+   "決算期は会社ごとに異なります。"
+  ]
+ },
+ "contact": "arai-sarai-data@proton.me",
+ "title_zh": "大企业真实的税率",
+ "tagline_zh": "法定实际税率约30%。我们根据有价证券报告书，比较各公司实际缴纳的法人税相对利润的比例。",
+ "short_zh": "大企业真实的税率",
+ "title_ko": "대기업의 진짜 세율",
+ "tagline_ko": "법정 실효세율은 약 30%. 유가증권보고서 수치로 각 회사가 이익 대비 실제로 낸 법인세 비율을 비교했습니다.",
+ "short_ko": "대기업의 진짜 세율",
+ "title_es": "Lo que realmente pagan de impuestos las grandes empresas",
+ "tagline_es": "El tipo legal ronda el 30%. Comparamos lo que cada empresa cotizada contabiliza como impuesto corriente frente a su beneficio.",
+ "short_es": "Lo que realmente pagan de impuestos las grandes empresas"
+}
